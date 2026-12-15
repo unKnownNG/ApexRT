@@ -1,0 +1,45 @@
+# Compiled binaries and build artifacts
+build/
+*.o
+*.d
+*.obj
+*.exe
+*.out
+
+# VirtualBox VM images, local snapshots, and QNX kernel traces
+vm10/
+*.vmdk
+*.vdi
+*.vbox
+*.vbox-prev
+*.kev
+
+# Eclipse / Momentics workspace metadata & local IDE files
+.metadata/
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+[Dd]esktop.ini
+*.swp
+*~
+
+# Runtime generated logs & telemetry
+logs/
+qcrit.csv
+jobs.csv
+decisions.csv
+events.csv
+summary.csv
+*.log
+*.tmp
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# SSH / PuTTY keys & credentials
+*.ppk
+*.key
+*.pem
